@@ -1,1 +1,1 @@
-The Symfony has been hacked? Defaced (Inti_Tests) sec
+-- Removed --
